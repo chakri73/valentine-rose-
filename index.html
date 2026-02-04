@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Rose Day</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <section class="center">
+    <h1>Happy Rose Day 🌹</h1>
+    <img class="rose" src="vln.png" alt="Rose" />
+    <div class="buttons">
+      <button id="accept">Accept ❤️</button>
+      <button id="reject">Reject 💔</button>
+    </div>
+  </section>
+
+  <script>
+    const rejectBtn = document.getElementById('reject');
+    const acceptBtn = document.getElementById('accept');
+
+    rejectBtn.addEventListener('mouseover', () => {
+      rejectBtn.style.position = 'absolute';
+      rejectBtn.style.left = Math.random() * 80 + '%';
+      rejectBtn.style.top = Math.random() * 80 + '%';
+    });
+
+    acceptBtn.onclick = () => {
+      window.location.href = 'index1.html';
+    };
+  </script>
+  <script src="index.js">
+  </script>
+</body>
+</body>
+
+</html>
